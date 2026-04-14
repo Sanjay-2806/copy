@@ -15,7 +15,7 @@ A 3D interactive sign language translator with AI-powered recognition and emoji-
 
 ### Method 1: Deploy via Cloudflare Dashboard
 
-1. **Prepare your repository:**
+1. **Prepare your repository:** 
    - Push your code to GitHub/GitLab
    - Ensure `GEMINI_API_KEY` is available
 
@@ -136,3 +136,4 @@ src/
 ## License
 
 MIT License - Feel free to use and modify for your projects.# ibm
+# copy
