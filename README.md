@@ -1,4 +1,4 @@
-# Sign Bridge Talk - AI Powered Sign Language Translator
+# Sign Bridge - AI Powered Sign Language Translator
 
 A 3D interactive sign language translator with AI-powered recognition and emoji-based sign language guidance.
 
